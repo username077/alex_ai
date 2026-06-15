@@ -1,0 +1,76 @@
+Request token IDs: [4827, 382, 261, 6602, 306, 27034, 22990, 30]
+Response token IDs: [32, 6602, 306, 20837, 382, 261, 3291, 7670, 328, 2201, 350, 9995, 261, 2195, 11, 997, 328, 261, 2195, 11, 503, 107300, 8, 484, 261, 2359, 14340, 13]
+prompt: 8 ,  completion: 28 , total: 36
+Decode check:
+What is a token in artificial intelligence?
+A token in AI is a small unit of text (like a word, part of a word, or punctuation) that a model processes.
+
+
+Request token IDs: [176289, 6602, 2860, 306, 1001, 4705, 21872, 13]
+Response token IDs: [4421, 2860, 382, 290, 2273, 328, 24212, 2201, 1511, 3291, 12762, 350, 64329, 8, 484, 448, 20837, 665, 1729, 326, 4218, 13]
+prompt: 8 ,  completion: 22 , total: 30
+Decode check:
+Explain tokenization in one simple sentence.
+Tokenization is the process of breaking text into small pieces (tokens) that an AI can read and understand.
+
+Request token IDs: [50117, 3407, 15652, 328, 7881, 328, 18926, 13]
+Response token IDs: [45, 1379, 11, 46847, 11, 2686, 193237]
+prompt: 8 ,  completion: 7 , total: 15
+Decode check:
+Give three examples of parts of speech.
+Noun, Verb, Adjective
+
+
+Request token IDs: [4827, 382, 290, 9809, 2870, 261, 50015, 326, 261, 22231, 30]
+Response token IDs: [32, 22231, 382, 261, 77177, 6577, 2452, 656, 28559, 152718, 11, 2049, 261, 50015, 382, 290, 6290, 22131, 1625, 328, 261, 2195, 13]
+prompt: 11 ,  completion: 23 , total: 34
+Decode check:
+What is the difference between a lemma and a stem?
+A stem is a simplified root made by removing endings, while a lemma is the actual dictionary form of a word.
+
+Request token IDs: [13903, 621, 6439, 7015, 3605, 20290, 7665, 328, 6391, 30]
+Response token IDs: [17238, 7015, 3605, 20290, 7665, 328, 6391, 2236, 20290, 5318, 6391, 11, 107300, 11, 166700, 11, 326, 2195, 7881, 945, 34229, 5251, 2647, 22772, 13]
+prompt: 10 ,  completion: 25 , total: 35
+Decode check:
+Why do language models count tokens instead of words?
+Language models count tokens instead of words because tokens handle words, punctuation, emojis, and word parts more efficiently across different languages.
+
+
+Request token IDs: [63048, 50346, 75096, 776, 743, 71454, 153167, 164268, 327, 30]
+Response token IDs: [4426, 2533, 776, 2733, 8577, 57513, 18983, 49683, 185886, 350, 8758, 67811, 11, 49683, 63537, 7388, 158794, 936, 67911, 5798, 4643, 14605, 14243, 4600, 136207, 125333, 13]
+prompt: 10 ,  completion: 27 , total: 37
+Decode check:
+Что такое токен в искусственном интеллекте?
+Токен — это маленькая часть текста (слово, часть слова или знак), которую ИИ использует для обработки языка.
+
+
+Request token IDs: [36430, 196911, 1287, 75096, 776, 177724, 72350, 14063, 5881, 43320, 22541, 13]
+Response token IDs: [4426, 2533, 776, 50925, 2733, 8577, 42254, 4702, 18700, 3746, 185886, 1235, 57513, 13298, 49408, 350, 338, 2533, 16301, 936, 16087, 5798, 4643, 13872, 167861, 816, 3077, 157940, 13]
+prompt: 12 ,  completion: 29 , total: 41
+Decode check:
+Объясни токенизацию одним простым предложением.
+Токенизация — это процесс разбиения текста на маленькие части (токены), которые ИИ может понимать и обрабатывать.
+
+
+Request token IDs: [23881, 3820, 44988, 39394, 17984, 5772, 191714, 181071, 13]
+Response token IDs: [3043, 34518, 87154, 11, 7728, 16994, 1031, 11, 23935, 16994, 190216]
+prompt: 9 ,  completion: 11 , total: 20
+Decode check:
+Приведи три примера частей речи.
+Существительное, Глагол, Прилагательное
+
+
+Request token IDs: [3540, 19907, 4702, 41866, 35060, 2390, 1574, 175631, 816, 20385, 1742, 63537, 30]
+Response token IDs: [8078, 1574, 4514, 2733, 8577, 30419, 969, 6650, 85615, 63537, 11, 960, 20385, 304, 350, 76330, 8, 2733, 22905, 176099, 21717, 4773, 11780, 6593, 11, 13461, 31762, 42411, 4739, 22541, 81518, 35488, 13]
+prompt: 13 ,  completion: 33 , total: 46
+Decode check:
+В чем разница между леммой и основой слова?
+Лемма — это словарная форма слова, а основа (stem) — упрощённый корень, полученный отсечением окончаний.
+
+
+Request token IDs: [168323, 42019, 173284, 71367, 147436, 75096, 16301, 11, 960, 1967, 63537, 30]
+Response token IDs: [13450, 6973, 173284, 71367, 147436, 75096, 16301, 11, 960, 1967, 63537, 11, 48993, 4863, 5750, 41952, 19761, 3077, 157940, 92747, 42019, 1654, 11, 15973, 1654, 31923, 1990, 9593, 816, 49408, 30419, 13]
+prompt: 12 ,  completion: 32 , total: 44
+Decode check:
+Почему языковые модели считают токены, а не слова?
+Языковые модели считают токены, а не слова, потому что так удобнее обрабатывать разные языки, знаки препинания и части слов.
